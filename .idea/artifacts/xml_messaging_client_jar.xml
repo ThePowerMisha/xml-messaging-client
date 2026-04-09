@@ -1,0 +1,17 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="xml-messaging-client:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/xml_messaging_client_jar</output-path>
+    <root id="archive" name="xml-messaging-client.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/META-INF/MANIFEST.MF" />
+      </element>
+      <element id="module-output" name="xml-messaging-client.main" />
+      <element id="library" level="project" name="Gradle: org.apache.logging.log4j:log4j-api:2.24.2" />
+      <element id="library" level="project" name="Gradle: org.apache.xmlbeans:xmlbeans:5.3.0" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/resources" />
+      <element id="dir-copy" path="$PROJECT_DIR$/build/generated-classes" />
+      <element id="dir-copy" path="$PROJECT_DIR$/build/generated-sources" />
+      <element id="dir-copy" path="$PROJECT_DIR$/build/resources" />
+    </root>
+  </artifact>
+</component>
